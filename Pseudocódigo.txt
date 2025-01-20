@@ -1,0 +1,11 @@
+Algoritmo AreaRetangulo;
+Variáveis comprimento, largura, área: real;
+Início
+    Escrever("Introduza o comprimento do retângulo: ");
+    Ler(comprimento);
+    Escrever("Introduza a largura do retângulo: ");
+    Ler(largura);
+
+    área <- comprimento * largura;
+    Escrever("A área do seu retângulo é ", área);
+Fim
